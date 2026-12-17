@@ -10,7 +10,9 @@ Every valid target answer that names one of 70 vendors, captured under method v1
 
 Read the study at https://broadcastwell.com/research/wrong-about-you. Every vendor's record is on its Absence Index page (https://index.broadcastwell.com/vendors/).
 
-> Operator disclosure. Broadcastwell ran this study and sells the Record Check, which applies the same classing to one company's answers. The data, the coding guide and the code are public so anyone can recompute every figure.
+> Operator disclosure. Broadcastwell ran this study and sells the plans linked below. The data, the coding guide and the code are public so anyone can recompute every figure.
+
+[Compare plans](https://broadcastwell.com/pricing)
 
 ## Results
 
