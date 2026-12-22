@@ -118,7 +118,7 @@ Wrong About You records what five AI engines stated about 70 vendors in answer t
 
 ## Disputes
 
-Any named company may request one no-cost re-run at hello@broadcastwell.com; both results are published. A correction is released as a new version with the change logged.
+Any named company may request one no-cost re-run at index@broadcastwell.com; both results are published. A correction is released as a new version with the change logged.
 
 ## Files
 
