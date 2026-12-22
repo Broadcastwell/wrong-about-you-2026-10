@@ -14,6 +14,8 @@ Read the study at https://broadcastwell.com/research/wrong-about-you. Every vend
 
 [Compare plans](https://broadcastwell.com/pricing)
 
+Does AI name your company when buyers ask? [Check my company, free](https://app.broadcastwell.com/start?utm_source=github&utm_medium=social&utm_campaign=organic-dec26). We ask AI engines three questions your buyers ask. No card and no account needed.
+
 ## Results
 
 - Vendors: 70 in 14 categories (the five most named vendors of each category in release 2026-09, the Agent Gap selection, DOI 10.5281/zenodo.23197560).

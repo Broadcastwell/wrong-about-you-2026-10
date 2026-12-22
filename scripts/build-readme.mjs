@@ -31,6 +31,8 @@ Read the study at https://broadcastwell.com/research/wrong-about-you. Every vend
 
 > Operator disclosure. Broadcastwell ran this study and sells the Record Check, which applies the same classing to one company's answers. The data, the coding guide and the code are public so anyone can recompute every figure.
 
+Does AI name your company when buyers ask? [Check my company, free](https://app.broadcastwell.com/start?utm_source=github&utm_medium=social&utm_campaign=organic-dec26). We ask AI engines three questions your buyers ask. No card and no account needed.
+
 ## Results
 
 - Vendors: ${t.vendors} in ${t.categories} categories (the five most named vendors of each category in release 2026-09, the Agent Gap selection, DOI 10.5281/zenodo.23197560).
