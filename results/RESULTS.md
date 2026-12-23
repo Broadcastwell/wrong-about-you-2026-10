@@ -156,6 +156,6 @@ Counts come before rates; every rate carries a Wilson 95 percent interval. Unver
 
 Review: 0 claims verified by two analysts, 0 in first review, 1894 unreviewed.
 
-Any named company may request one no-cost re-run at index@broadcastwell.com; both results are published.
+Any named company may request one no-cost re-run at hello@broadcastwell.com; both results are published.
 
 Review changes: data/review_log.csv. Source provenance corrections: data/provenance_log.csv.
