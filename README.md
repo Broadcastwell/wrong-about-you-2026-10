@@ -14,7 +14,7 @@ Read the study at https://broadcastwell.com/research/wrong-about-you. Every vend
 
 [Compare plans](https://broadcastwell.com/pricing)
 
-Does AI name your company when buyers ask? [Check my company, free](https://app.broadcastwell.com/start?utm_source=github&utm_medium=social&utm_campaign=organic-dec26). We ask AI engines three questions your buyers ask. No card and no account needed.
+Does AI name your company when buyers ask? [Check my company, free](https://app.broadcastwell.com/start?utm_source=github&utm_medium=social&utm_campaign=organic-dec26). We ask AI engines three questions your buyers might ask, and you can change each one. No card and no account needed.
 
 ## Results
 
